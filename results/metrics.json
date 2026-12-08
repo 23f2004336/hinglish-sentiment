@@ -1,0 +1,11 @@
+{
+  "split": "test",
+  "metric": "macro_f1",
+  "rows": {"overall": 8538, "hinglish": 485},
+  "models": {
+    "tfidf_logreg": {"overall": 0.817, "hinglish": 0.518, "english": 0.826, "source": "notebooks/01-eda-baseline.ipynb"},
+    "mbert_3ep":    {"overall": 0.847, "hinglish": 0.630, "english": 0.855, "source": "earlier run before code moved to src/ (output not kept in this repo)"},
+    "muril_2ep":    {"overall": 0.847, "hinglish": 0.624, "english": 0.856, "source": "notebooks/03-error-analysis.ipynb (scores Shrishti03/hinglish-sentiment-muril from the Hub)"}
+  },
+  "muril_hinglish_recall": {"negative": 0.49, "neutral": 0.86, "positive": 0.45}
+}
