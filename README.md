@@ -5,11 +5,12 @@ Hinglish (romanized Hindi mixed with English), and compared them against a TF-ID
 The focus is on how the models do on the **Hinglish subset**, not just the overall score.
 
 - **Model:** [Shrishti03/hinglish-sentiment-muril](https://huggingface.co/Shrishti03/hinglish-sentiment-muril)
-- **Demo:** (https://huggingface.co/spaces/Shrishti03/hinglish-sentiment) (Hugging Face Space)
+- **Demo:** [Shrishti03/hinglish-sentiment](https://huggingface.co/spaces/Shrishti03/hinglish-sentiment) (Hugging Face Space)
 
 ## Results
 
-Macro F1 on the test set (8,538 rows; 485 of them Hinglish).
+Macro F1 on the test set (8,538 rows; 485 of them Hinglish). See [`results/README.md`](results/README.md) for which
+notebook produced each number.
 
 | Model | Overall | Hinglish | English |
 |---|---|---|---|
@@ -69,14 +70,14 @@ about 114K rows (train 96.7K / validation 8.5K / test 8.5K). Labels: 0 = negativ
 
 ```
 notebooks/
-  01_eda_baseline.ipynb     data, Hinglish tagging, TF-IDF baseline
-  02_finetune.ipynb         fine-tune MuRIL / mBERT, results table
-  03_error_analysis.ipynb   confusion matrix, example mistakes
+  01-eda-baseline.ipynb     data, Hinglish tagging, TF-IDF baseline
+  02-finetune.ipynb         fine-tune MuRIL / mBERT, push to the Hub
+  03-error-analysis.ipynb   score the Hub model, confusion matrix, example mistakes
 src/
   preprocess.py             clean_text, is_hinglish
   data.py                   load + clean + tag the dataset
   train.py                  run(): fine-tune, evaluate, save, push to Hub
-results/                    metrics and plots
+results/                    metrics.json, confusion matrix, where each number comes from
 ```
 
 ## How to run
